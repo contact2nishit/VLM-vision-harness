@@ -1,0 +1,12 @@
+# Episode logs, videos, probe images
+outputs/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Local
+.env
+MUJOCO_LOG.TXT
+*.partial.mp4
+externals/

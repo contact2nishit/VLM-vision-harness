@@ -1,0 +1,34 @@
+{
+  "model": "depth-anything/DA3METRIC-LARGE",
+  "calibration_seeds": [
+    100,
+    101,
+    102,
+    103,
+    104
+  ],
+  "test_seeds": [
+    0,
+    1
+  ],
+  "cameras": {
+    "robot0_agentview_right": {
+      "scale": 1.1473006010055542,
+      "test_error_on_can_cm": {
+        "raw_median": 12.774980068206787,
+        "calibrated_median": 2.706469029386227,
+        "calibrated_max": 3.579603202474857,
+        "n": 8
+      }
+    },
+    "robot0_eye_in_hand": {
+      "scale": 0.6770970821380615,
+      "test_error_on_can_cm": {
+        "raw_median": 26.06174796819687,
+        "calibrated_median": 10.316283434594808,
+        "calibrated_max": 27.16045991301428,
+        "n": 8
+      }
+    }
+  }
+}
